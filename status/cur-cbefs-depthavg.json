@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "product": "cur-cbefs-depthavg",
+ "title": "CBEFS currents averaged over the whole water column",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-06T15:51:43Z",
+ "updated": "2026-12-06T15:51:43Z",
+ "hour": "2026-12-06T12:00:00Z",
+ "modelRun": "2026-12-06T00:00:00Z",
+ "source": "Chesapeake Bay Environmental Forecast System (CBEFS), Virginia Institute of Marine Science",
+ "hours": [
+  "2026-12-06T12:00:00Z"
+ ],
+ "files": {
+  "cur-cbefs-depthavg.json": {
+   "bytes": 1330010,
+   "sha256": "2ca0cc26bf9c20c698a8a1814b801c1e6212d70ae5ae285ffdc8ac0c4e1bf3d5"
+  },
+  "cur-cbefs-depthavg.v20261206T1200Z.json": {
+   "bytes": 1326818
+  },
+  "cur-cbefs-depthavg.v20261206T1800Z.json": {
+   "bytes": 1356201
+  },
+  "cur-cbefs-depthavg.v20261207T0000Z.json": {
+   "bytes": 1317995
+  },
+  "cur-cbefs-depthavg.v20261207T0600Z.json": {
+   "bytes": 1335590
+  },
+  "cur-cbefs-depthavg.v20261207T1200Z.json": {
+   "bytes": 1339913
+  },
+  "cur-cbefs-depthavg.v20261207T1800Z.json": {
+   "bytes": 1341469
+  },
+  "cur-cbefs-depthavg.v20261208T0000Z.json": {
+   "bytes": 1348427
+  },
+  "cur-cbefs-depthavg.v20261208T0600Z.json": {
+   "bytes": 1369728
+  },
+  "cur-cbefs-depthavg.v20261208T1200Z.json": {
+   "bytes": 1329053
+  }
+ }
+}

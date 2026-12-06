@@ -1,0 +1,238 @@
+{
+ "schema": 1,
+ "product": "uv-cbefs",
+ "title": "CBEFS currents at Mercator's depths",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-06T15:51:43Z",
+ "updated": "2026-12-06T15:51:43Z",
+ "hour": "2026-12-06T12:00:00Z",
+ "modelRun": "2026-12-06T00:00:00Z",
+ "source": "Chesapeake Bay Environmental Forecast System (CBEFS), Virginia Institute of Marine Science",
+ "hours": [
+  "2026-12-06T12:00:00Z"
+ ],
+ "files": {
+  "uv-cbefs-0m.json": {
+   "bytes": 1344143,
+   "sha256": "a1d47644302151aedf31375a1a4fd9640b89c5e8d89ea0bcabf68126bce79c60"
+  },
+  "uv-cbefs-0m.v20261206T1200Z.json": {
+   "bytes": 1342681
+  },
+  "uv-cbefs-0m.v20261207T1200Z.json": {
+   "bytes": 1326578
+  },
+  "uv-cbefs-0m.v20261208T1200Z.json": {
+   "bytes": 1396259
+  },
+  "uv-cbefs-10m.json": {
+   "bytes": 1380744,
+   "sha256": "299543ad7656a612a9bd2cb0fbd323bbc0058eacffdf6e3aa8af20e2bd25b5bb"
+  },
+  "uv-cbefs-10m.v20261206T1200Z.json": {
+   "bytes": 1379274
+  },
+  "uv-cbefs-10m.v20261207T1200Z.json": {
+   "bytes": 1393094
+  },
+  "uv-cbefs-10m.v20261208T1200Z.json": {
+   "bytes": 1386037
+  },
+  "uv-cbefs-11m.json": {
+   "bytes": 1387732,
+   "sha256": "c2b32f44748cac8e3c1d333fa7a417955ed7cdc3835de6e176314518dfb31854"
+  },
+  "uv-cbefs-11m.v20261206T1200Z.json": {
+   "bytes": 1386262
+  },
+  "uv-cbefs-11m.v20261207T1200Z.json": {
+   "bytes": 1403563
+  },
+  "uv-cbefs-11m.v20261208T1200Z.json": {
+   "bytes": 1389392
+  },
+  "uv-cbefs-13m.json": {
+   "bytes": 1399403,
+   "sha256": "88452e1d26216ce5ec3db6d56e1e5a74e32f8353bec7e9f5ab11e2e3f4219dfa"
+  },
+  "uv-cbefs-13m.v20261206T1200Z.json": {
+   "bytes": 1397933
+  },
+  "uv-cbefs-13m.v20261207T1200Z.json": {
+   "bytes": 1414707
+  },
+  "uv-cbefs-13m.v20261208T1200Z.json": {
+   "bytes": 1399492
+  },
+  "uv-cbefs-16m.json": {
+   "bytes": 1408961,
+   "sha256": "a81dbb260e470d4e0976d7e9a2920589fb1269717a6f4f0b8b0a394d780f9059"
+  },
+  "uv-cbefs-16m.v20261206T1200Z.json": {
+   "bytes": 1407491
+  },
+  "uv-cbefs-16m.v20261207T1200Z.json": {
+   "bytes": 1422491
+  },
+  "uv-cbefs-16m.v20261208T1200Z.json": {
+   "bytes": 1410378
+  },
+  "uv-cbefs-18m.json": {
+   "bytes": 1419277,
+   "sha256": "9f6b5ac9e400b6448c23362b060d743715816a7cede43f5bda026cdceb6ea107"
+  },
+  "uv-cbefs-18m.v20261206T1200Z.json": {
+   "bytes": 1417807
+  },
+  "uv-cbefs-18m.v20261207T1200Z.json": {
+   "bytes": 1429975
+  },
+  "uv-cbefs-18m.v20261208T1200Z.json": {
+   "bytes": 1419882
+  },
+  "uv-cbefs-22m.json": {
+   "bytes": 1430155,
+   "sha256": "7e768508ac3568ed306e79a968062683aba758f91f347536d73ef1fee3bc9a5f"
+  },
+  "uv-cbefs-22m.v20261206T1200Z.json": {
+   "bytes": 1428685
+  },
+  "uv-cbefs-22m.v20261207T1200Z.json": {
+   "bytes": 1438098
+  },
+  "uv-cbefs-22m.v20261208T1200Z.json": {
+   "bytes": 1429955
+  },
+  "uv-cbefs-25m.json": {
+   "bytes": 1440730,
+   "sha256": "26038716f4a85a41d8dfa88af963362234997e1b2f7f7a6042b6795b8993739f"
+  },
+  "uv-cbefs-25m.v20261206T1200Z.json": {
+   "bytes": 1439260
+  },
+  "uv-cbefs-25m.v20261207T1200Z.json": {
+   "bytes": 1446037
+  },
+  "uv-cbefs-25m.v20261208T1200Z.json": {
+   "bytes": 1439388
+  },
+  "uv-cbefs-29m.json": {
+   "bytes": 1454914,
+   "sha256": "a1a75ee7ac1fcc06c5d272dc83a9038c7cd4b618ad8446bcb917e4a50742f61b"
+  },
+  "uv-cbefs-29m.v20261206T1200Z.json": {
+   "bytes": 1453444
+  },
+  "uv-cbefs-29m.v20261207T1200Z.json": {
+   "bytes": 1457876
+  },
+  "uv-cbefs-29m.v20261208T1200Z.json": {
+   "bytes": 1453741
+  },
+  "uv-cbefs-2m.json": {
+   "bytes": 1332156,
+   "sha256": "38f617fd481780b928c5be889deec9c39ec7fe858f3610ec46c102d04ae03b50"
+  },
+  "uv-cbefs-2m.v20261206T1200Z.json": {
+   "bytes": 1330694
+  },
+  "uv-cbefs-2m.v20261207T1200Z.json": {
+   "bytes": 1338005
+  },
+  "uv-cbefs-2m.v20261208T1200Z.json": {
+   "bytes": 1398328
+  },
+  "uv-cbefs-34m.json": {
+   "bytes": 1470143,
+   "sha256": "f76919a973fc4014eb0af19c087b728372d20649fbe3e1f59b90af019125d066"
+  },
+  "uv-cbefs-34m.v20261206T1200Z.json": {
+   "bytes": 1468673
+  },
+  "uv-cbefs-34m.v20261207T1200Z.json": {
+   "bytes": 1469412
+  },
+  "uv-cbefs-34m.v20261208T1200Z.json": {
+   "bytes": 1468276
+  },
+  "uv-cbefs-3m.json": {
+   "bytes": 1333693,
+   "sha256": "343986ba06dbaaea3e2211766eec3f7d6ec2e4b1f62237cd8e4afecaccc071e1"
+  },
+  "uv-cbefs-3m.v20261206T1200Z.json": {
+   "bytes": 1332231
+  },
+  "uv-cbefs-3m.v20261207T1200Z.json": {
+   "bytes": 1350152
+  },
+  "uv-cbefs-3m.v20261208T1200Z.json": {
+   "bytes": 1405856
+  },
+  "uv-cbefs-40m.json": {
+   "bytes": 1473933,
+   "sha256": "f2f9441fdc24e110e612072f75657f619047eef7c4565a436b6d1daff6c29d8a"
+  },
+  "uv-cbefs-40m.v20261206T1200Z.json": {
+   "bytes": 1472463
+  },
+  "uv-cbefs-40m.v20261207T1200Z.json": {
+   "bytes": 1472489
+  },
+  "uv-cbefs-40m.v20261208T1200Z.json": {
+   "bytes": 1472459
+  },
+  "uv-cbefs-4m.json": {
+   "bytes": 1337094,
+   "sha256": "93400355e1039a5153fbb26271edda5fa49e8e70840ad8f771630de0602baddd"
+  },
+  "uv-cbefs-4m.v20261206T1200Z.json": {
+   "bytes": 1335632
+  },
+  "uv-cbefs-4m.v20261207T1200Z.json": {
+   "bytes": 1357865
+  },
+  "uv-cbefs-4m.v20261208T1200Z.json": {
+   "bytes": 1402212
+  },
+  "uv-cbefs-5m.json": {
+   "bytes": 1348810,
+   "sha256": "0160911506c801a5e8f007fb1ebf1d5851862d0a79e571d90f55bbb50192eff7"
+  },
+  "uv-cbefs-5m.v20261206T1200Z.json": {
+   "bytes": 1347348
+  },
+  "uv-cbefs-5m.v20261207T1200Z.json": {
+   "bytes": 1366467
+  },
+  "uv-cbefs-5m.v20261208T1200Z.json": {
+   "bytes": 1395365
+  },
+  "uv-cbefs-6m.json": {
+   "bytes": 1364040,
+   "sha256": "e7490f389a99d021b597db9e76711b21fb361cf1b634e52d098d5159e00707af"
+  },
+  "uv-cbefs-6m.v20261206T1200Z.json": {
+   "bytes": 1362578
+  },
+  "uv-cbefs-6m.v20261207T1200Z.json": {
+   "bytes": 1376855
+  },
+  "uv-cbefs-6m.v20261208T1200Z.json": {
+   "bytes": 1385495
+  },
+  "uv-cbefs-8m.json": {
+   "bytes": 1373778,
+   "sha256": "32c58c44010db8518cbce6a18dbfb2fcce8865da76178e123d18d1a312cb6b10"
+  },
+  "uv-cbefs-8m.v20261206T1200Z.json": {
+   "bytes": 1372316
+  },
+  "uv-cbefs-8m.v20261207T1200Z.json": {
+   "bytes": 1384696
+  },
+  "uv-cbefs-8m.v20261208T1200Z.json": {
+   "bytes": 1383217
+  }
+ }
+}

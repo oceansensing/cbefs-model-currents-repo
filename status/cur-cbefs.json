@@ -1,0 +1,171 @@
+{
+ "schema": 1,
+ "product": "cur-cbefs",
+ "title": "CBEFS surface currents",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-06T15:51:43Z",
+ "updated": "2026-12-06T15:51:43Z",
+ "hour": "2026-12-06T15:00:00Z",
+ "modelRun": "2026-12-06T00:00:00Z",
+ "source": "Chesapeake Bay Environmental Forecast System (CBEFS), Virginia Institute of Marine Science",
+ "hours": [
+  "2026-12-06T15:00:00Z"
+ ],
+ "files": {
+  "cur-cbefs.json": {
+   "bytes": 1399869,
+   "sha256": "1d9f3e66f61cbeff0508d5bc35a27d63986abd41c9dd06200a12c62c030d9416"
+  },
+  "cur-cbefs.v20261206T1200Z.json": {
+   "bytes": 1393415
+  },
+  "cur-cbefs.v20261206T1500Z.json": {
+   "bytes": 1383351
+  },
+  "cur-cbefs.v20261206T1600Z.json": {
+   "bytes": 1388113
+  },
+  "cur-cbefs.v20261206T1700Z.json": {
+   "bytes": 1385127
+  },
+  "cur-cbefs.v20261206T1800Z.json": {
+   "bytes": 1383234
+  },
+  "cur-cbefs.v20261206T1900Z.json": {
+   "bytes": 1382588
+  },
+  "cur-cbefs.v20261206T2000Z.json": {
+   "bytes": 1384156
+  },
+  "cur-cbefs.v20261206T2100Z.json": {
+   "bytes": 1383588
+  },
+  "cur-cbefs.v20261206T2200Z.json": {
+   "bytes": 1376925
+  },
+  "cur-cbefs.v20261206T2300Z.json": {
+   "bytes": 1365734
+  },
+  "cur-cbefs.v20261207T0000Z.json": {
+   "bytes": 1359536
+  },
+  "cur-cbefs.v20261207T0100Z.json": {
+   "bytes": 1364645
+  },
+  "cur-cbefs.v20261207T0200Z.json": {
+   "bytes": 1364063
+  },
+  "cur-cbefs.v20261207T0300Z.json": {
+   "bytes": 1362553
+  },
+  "cur-cbefs.v20261207T0400Z.json": {
+   "bytes": 1359557
+  },
+  "cur-cbefs.v20261207T0500Z.json": {
+   "bytes": 1355729
+  },
+  "cur-cbefs.v20261207T0600Z.json": {
+   "bytes": 1352420
+  },
+  "cur-cbefs.v20261207T0700Z.json": {
+   "bytes": 1352355
+  },
+  "cur-cbefs.v20261207T0800Z.json": {
+   "bytes": 1352777
+  },
+  "cur-cbefs.v20261207T0900Z.json": {
+   "bytes": 1354375
+  },
+  "cur-cbefs.v20261207T1000Z.json": {
+   "bytes": 1355957
+  },
+  "cur-cbefs.v20261207T1100Z.json": {
+   "bytes": 1355364
+  },
+  "cur-cbefs.v20261207T1200Z.json": {
+   "bytes": 1357052
+  },
+  "cur-cbefs.v20261207T1300Z.json": {
+   "bytes": 1360360
+  },
+  "cur-cbefs.v20261207T1400Z.json": {
+   "bytes": 1358968
+  },
+  "cur-cbefs.v20261207T1500Z.json": {
+   "bytes": 1356335
+  },
+  "cur-cbefs.v20261207T1600Z.json": {
+   "bytes": 1367195
+  },
+  "cur-cbefs.v20261207T1700Z.json": {
+   "bytes": 1387127
+  },
+  "cur-cbefs.v20261207T1800Z.json": {
+   "bytes": 1402327
+  },
+  "cur-cbefs.v20261207T1900Z.json": {
+   "bytes": 1405214
+  },
+  "cur-cbefs.v20261207T2000Z.json": {
+   "bytes": 1403825
+  },
+  "cur-cbefs.v20261207T2100Z.json": {
+   "bytes": 1399167
+  },
+  "cur-cbefs.v20261207T2200Z.json": {
+   "bytes": 1408393
+  },
+  "cur-cbefs.v20261207T2300Z.json": {
+   "bytes": 1411031
+  },
+  "cur-cbefs.v20261208T0000Z.json": {
+   "bytes": 1410831
+  },
+  "cur-cbefs.v20261208T0100Z.json": {
+   "bytes": 1409594
+  },
+  "cur-cbefs.v20261208T0200Z.json": {
+   "bytes": 1407235
+  },
+  "cur-cbefs.v20261208T0300Z.json": {
+   "bytes": 1408369
+  },
+  "cur-cbefs.v20261208T0400Z.json": {
+   "bytes": 1412258
+  },
+  "cur-cbefs.v20261208T0500Z.json": {
+   "bytes": 1417024
+  },
+  "cur-cbefs.v20261208T0600Z.json": {
+   "bytes": 1420461
+  },
+  "cur-cbefs.v20261208T0700Z.json": {
+   "bytes": 1420331
+  },
+  "cur-cbefs.v20261208T0800Z.json": {
+   "bytes": 1417242
+  },
+  "cur-cbefs.v20261208T0900Z.json": {
+   "bytes": 1415819
+  },
+  "cur-cbefs.v20261208T1000Z.json": {
+   "bytes": 1414410
+  },
+  "cur-cbefs.v20261208T1100Z.json": {
+   "bytes": 1409799
+  },
+  "cur-cbefs.v20261208T1200Z.json": {
+   "bytes": 1398812
+  },
+  "cur-cbefs.v20261208T1300Z.json": {
+   "bytes": 1387882
+  },
+  "cur-cbefs.v20261208T1400Z.json": {
+   "bytes": 1381708
+  },
+  "cur-cbefs.v20261208T1500Z.json": {
+   "bytes": 1377091
+  }
+ }
+}
