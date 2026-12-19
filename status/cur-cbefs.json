@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "product": "cur-cbefs",
+ "title": "CBEFS surface currents",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-19T18:51:55Z",
+ "updated": "2026-12-19T18:51:55Z",
+ "hour": "2026-12-19T18:00:00Z",
+ "modelRun": "2026-12-19T00:00:00Z",
+ "source": "Chesapeake Bay Environmental Forecast System (CBEFS), Virginia Institute of Marine Science",
+ "hours": [
+  "2026-12-19T18:00:00Z"
+ ],
+ "files": {
+  "cur-cbefs.json": {
+   "bytes": 1431324,
+   "sha256": "c9bb45b9ea57f74cf9abc8395fcf10d64d397f391734f3daf82ee817631c0e57"
+  },
+  "cur-cbefs.v20261219T1500Z.json": {
+   "bytes": 1412111
+  },
+  "cur-cbefs.v20261219T1800Z.json": {
+   "bytes": 1414806
+  },
+  "cur-cbefs.v20261221T1600Z.json": {
+   "bytes": 1383887
+  },
+  "cur-cbefs.v20261221T1700Z.json": {
+   "bytes": 1379663
+  },
+  "cur-cbefs.v20261221T1800Z.json": {
+   "bytes": 1383831
+  }
+ }
+}
