@@ -1,0 +1,12 @@
+# cbefs-model-currents-repo
+
+The Chesapeake Bay Environmental Forecast System's currents, as gridded data
+for the oceansensing.org ocean map: at the surface, averaged over the whole
+water column, at the bottom and at fixed depths, from a day behind to two days
+ahead.
+
+Updated every three hours.
+
+## Sources and credits
+
+The Virginia Institute of Marine Science's Chesapeake Bay Environmental Forecast System (CBEFS). The files' own license: *"These data are freely available for public use. Please cite the Chesapeake Bay Environmental Forecast System (CBEFS), Virginia Institute of Marine Science, when using this data."* The citation is carried in every published header's `source`.
