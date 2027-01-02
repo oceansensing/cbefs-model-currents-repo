@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "product": "cur-cbefs-bottom",
+ "title": "CBEFS bottom currents",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T09:52:04Z",
+ "began": "2027-01-02T09:51:52Z",
+ "updated": "2027-01-02T06:52:48Z",
+ "hour": "2027-01-02T06:00:00Z",
+ "modelRun": "2027-01-01T00:00:00Z",
+ "source": "Chesapeake Bay Environmental Forecast System (CBEFS), Virginia Institute of Marine Science",
+ "hours": [
+  "2027-01-02T06:00:00Z"
+ ],
+ "files": {
+  "cur-cbefs-bottom.json": {
+   "bytes": 1322678,
+   "sha256": "7a5cb182ae6718c39c28f511d25372e2eda815953d8d1039dfb759ea9e9b8df1"
+  },
+  "cur-cbefs-bottom.v20270102T0600Z.json": {
+   "bytes": 1319538
+  }
+ }
+}

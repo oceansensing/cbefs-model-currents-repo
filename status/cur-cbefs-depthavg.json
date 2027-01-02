@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "product": "cur-cbefs-depthavg",
+ "title": "CBEFS currents averaged over the whole water column",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T09:52:04Z",
+ "began": "2027-01-02T09:51:52Z",
+ "updated": "2027-01-02T06:52:48Z",
+ "hour": "2027-01-02T06:00:00Z",
+ "modelRun": "2027-01-01T00:00:00Z",
+ "source": "Chesapeake Bay Environmental Forecast System (CBEFS), Virginia Institute of Marine Science",
+ "hours": [
+  "2027-01-02T06:00:00Z"
+ ],
+ "files": {
+  "cur-cbefs-depthavg.json": {
+   "bytes": 1346213,
+   "sha256": "bd1c7a7bad1bb808c6089f4d5f82172301386749c68055ccfdc6d59099daa047"
+  },
+  "cur-cbefs-depthavg.v20270102T0600Z.json": {
+   "bytes": 1343021
+  }
+ }
+}
